@@ -21,8 +21,9 @@ st.markdown("""
 
 :root {
     --gold: #D4AF37;
+    --brand: #A57CFF;
     --gold-light: #F0D060;
-    --dark: #0D0D0D;
+    --dark: #071029;
     --dark2: #161616;
     --dark3: #1E1E1E;
     --dark4: #252525;
@@ -52,7 +53,7 @@ html, body, [class*="css"] {
     font-family: 'Playfair Display', serif;
     font-size: 2.8rem;
     font-weight: 900;
-    color: var(--gold);
+    color: var(--brand);
     letter-spacing: -1px;
     margin: 0;
     line-height: 1;
@@ -65,10 +66,9 @@ html, body, [class*="css"] {
     margin-top: 6px;
 }
 
-/* Status bar */
 .status-bar {
-    background: var(--dark3);
-    border: 1px solid var(--border);
+    background: #ffffff;
+    border: 1px solid #e6e6e6;
     border-radius: 10px;
     padding: 12px 20px;
     margin-bottom: 16px;
@@ -89,10 +89,9 @@ html, body, [class*="css"] {
     50% { opacity: 0.3; }
 }
 
-/* Info cards */
 .info-card {
-    background: var(--dark3);
-    border: 1px solid var(--border);
+    background: #ffffff;
+    border: 1px solid #e6e6e6;
     border-radius: 10px;
     padding: 14px 18px;
     margin-bottom: 12px;
@@ -111,10 +110,9 @@ html, body, [class*="css"] {
     margin: 0;
 }
 
-/* Move history */
 .move-history {
-    background: var(--dark3);
-    border: 1px solid var(--border);
+    background: #ffffff;
+    border: 1px solid #e6e6e6;
     border-radius: 10px;
     padding: 14px 18px;
     max-height: 220px;
@@ -129,13 +127,14 @@ html, body, [class*="css"] {
 
 /* Sidebar */
 [data-testid="stSidebar"] {
-    background-color: var(--dark2) !important;
-    border-right: 1px solid var(--border);
+    background-color: #ffffff !important;
+    color: #071029 !important;
+    border-right: 1px solid #e6e6e6;
 }
 [data-testid="stSidebar"] h1,
 [data-testid="stSidebar"] h2,
 [data-testid="stSidebar"] h3 {
-    color: var(--gold) !important;
+    color: var(--brand) !important;
     font-family: 'Playfair Display', serif;
 }
 
@@ -169,13 +168,13 @@ html, body, [class*="css"] {
 /* Metric */
 .stMetric { background: var(--dark3); border-radius: 10px; padding: 12px; border: 1px solid var(--border); }
 
-/* Board container */
 .board-wrap {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: var(--dark2);
-    border: 1px solid var(--border);
+    background: #ffffff;
+    color: #071029;
+    border: 1px solid #e6e6e6;
     border-radius: 14px;
     padding: 20px;
 }
@@ -594,10 +593,10 @@ with col_board:
         lastmove=last_move,
         size=480,
         colors={
-            "square light": "#F0D9B5",
-            "square dark": "#B58863",
-            "square light lastmove": "#CDD26A",
-            "square dark lastmove": "#AAAA44",
+            "square light": "#E9D8FF",
+            "square dark": "#6B3FA0",
+            "square light lastmove": "#F2E6FF",
+            "square dark lastmove": "#B78CFF",
         },
         flipped=(st.session_state.player_color == chess.BLACK)
     )
@@ -722,3 +721,4 @@ with col_info:
   </p>
 </div>
 """, unsafe_allow_html=True)
+
